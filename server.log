@@ -1,0 +1,17 @@
+
+> fascia-app@0.1.0 dev
+> next dev -p 5555 -p 3030
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /Users/bera/Documents/GitHub/fasciaapp/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /Users/bera/Documents/GitHub/fasciaapp/fascia-app/package-lock.json
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3030
+- Network:       http://192.168.1.104:3030
+
+✓ Starting...
+✓ Ready in 582ms

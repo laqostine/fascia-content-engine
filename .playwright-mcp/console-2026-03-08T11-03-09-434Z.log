@@ -1,0 +1,8 @@
+[   13852ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   13878ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   69839ms] [WARNING] W0308 11:04:19.272999 2225904 gl_context.cc:1118] OpenGL error checking is disabled @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   70217ms] [WARNING] W0308 11:04:19.649999 2225904 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[  175314ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[  175326ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[  514196ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[  514208ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127

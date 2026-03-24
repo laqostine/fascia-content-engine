@@ -1,0 +1,23 @@
+[    7554ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[    7591ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   23974ms] [WARNING] W0308 10:44:55.268000 2225904 gl_context.cc:1118] OpenGL error checking is disabled @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   24297ms] [WARNING] W0308 10:44:55.590000 2225904 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   69169ms] [ERROR] Failed to parse JSON response: {
+  "analysis": {
+    "primaryDysfunction": {
+      "location": "Pelvik Rotasyonel Disfonksiyon",
+      "mechanism": "Verilerinizdeki 151.3°'lik şiddetli pelvik rotasyon, birincil disfonksiyonu işaret etmektedir. Günlük 6 saatlik oturma süreniz, kalça fleksörlerinde (iliopsoas, rectus femoris) asimetrik kısalığa ve kalça ekstansörleri/abduktörleri (gluteus maximus, medius) gibi karşıt kaslarda asimetrik inhibisyona yol açmıştır. Bu nöromüsküler dengesizlik, pelvisin bir tarafının diğerine göre b @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   69170ms] [ERROR] ❌ Error generating report: Error: Invalid JSON response from AI
+    at GeminiClient.parseJSONResponse (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:7821:15)
+    at GeminiClient.generateCompleteReport (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:7788:33)
+    at async handleSymptomsComplete (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:8195:51)
+    at async handleSymptomSkip (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:8223:9) @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   69170ms] [ERROR] Error: Failed to generate complete report
+    at GeminiClient.generateCompleteReport (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:7793:19)
+    at async handleSymptomsComplete (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:8195:51)
+    at async handleSymptomSkip (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:8223:9) @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[  277981ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=d6XWn9d3z2O6ujQWeZKdi' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  278985ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=d6XWn9d3z2O6ujQWeZKdi' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  279987ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=d6XWn9d3z2O6ujQWeZKdi' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  280990ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=d6XWn9d3z2O6ujQWeZKdi' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  281994ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=d6XWn9d3z2O6ujQWeZKdi' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878

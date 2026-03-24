@@ -1,0 +1,25 @@
+[     630ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   31483ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   31513ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   81126ms] [WARNING] GSAP target .step-content not found. https://gsap.com @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   81126ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   81680ms] [WARNING] W0309 10:56:57.419000 2225904 gl_context.cc:1118] OpenGL error checking is disabled @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   87182ms] [WARNING] W0309 10:57:02.920999 2225904 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[  177508ms] [WARNING] GSAP target .step-content not found. https://gsap.com @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[  177509ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[  177579ms] [WARNING] GSAP target .step-content not found. https://gsap.com @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[  177607ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 3551936ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 3552419ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 5310243ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 5605993ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 5901492ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 5917143ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 6895093ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 7067048ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 8794442ms] [WARNING] THREE.THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 8876342ms] [ERROR] Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://react.dev/link/setstate-in-render Home TwoPhotoCapture TwoPhotoCapture @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[ 8876355ms] [WARNING] GSAP target .step-content not found. https://gsap.com @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 8876356ms] [WARNING] GSAP target  not found. https://gsap.com @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 8877163ms] [WARNING] W0309 13:23:32.902000 2225904 gl_context.cc:1118] OpenGL error checking is disabled @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[ 8877185ms] [WARNING] W0309 13:23:32.924000 2225904 gl_context.cc:1118] OpenGL error checking is disabled @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297

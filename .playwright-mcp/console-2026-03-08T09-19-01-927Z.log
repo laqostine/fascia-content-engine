@@ -1,0 +1,11 @@
+[   16637ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   16649ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   33308ms] [WARNING] W0308 09:19:35.235000 2225904 gl_context.cc:1118] OpenGL error checking is disabled @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   38222ms] [WARNING] W0308 09:19:40.148000 2225904 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[  598252ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5555/api/analyze:0
+[  598254ms] [ERROR] ❌ Error generating report: Error: All models failed. Please check API key and model availability.
+    at GeminiClient.generateCompleteReport (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:7835:23)
+    at async handleSymptomsComplete (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:8242:51) @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[  598256ms] [ERROR] Error: Failed to generate complete report
+    at GeminiClient.generateCompleteReport (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:7847:19)
+    at async handleSymptomsComplete (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:8242:51) @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127

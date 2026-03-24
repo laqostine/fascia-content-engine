@@ -1,0 +1,28 @@
+[   14264ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   14284ms] [ERROR] Camera error: NotAllowedError: Permission denied @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   32774ms] [WARNING] W0308 10:28:49.496999 2225904 gl_context.cc:1118] OpenGL error checking is disabled @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   33123ms] [WARNING] W0308 10:28:49.847000 2225904 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX. @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:2297
+[   91366ms] [ERROR] Failed to parse JSON response: {
+  "analysis": {
+    "primaryDysfunction": {
+      "location": "Sağ kalça ve pelvis (pelvisin anterior tilt ve rotasyonu)",
+      "mechanism": "Analiz, sağ ayak bileği burkulması (2021) geçmişiniz ve uzun süreli oturma alışkanlığınızın birleşimiyle tetiklenen, 'Alt Çapraz Sendrom' (Lower Crossed Syndrome - LCS) olarak bilinen birincil bir disfonksiyonu işaret etmektedir. MedyaPipe ölçümlerinizde 'pelvik tiltin 179.6° (şiddetli)' ve 'sağ kalçanın daha yüksek' olması, pelvisin aşırı anterior tilt @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   91367ms] [ERROR] ❌ Error generating report: Error: Invalid JSON response from AI
+    at GeminiClient.parseJSONResponse (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:7875:15)
+    at GeminiClient.generateCompleteReport (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:7842:33)
+    at async handleSymptomsComplete (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:8249:51) @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[   91367ms] [ERROR] Error: Failed to generate complete report
+    at GeminiClient.generateCompleteReport (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:7847:19)
+    at async handleSymptomsComplete (http://localhost:5555/_next/static/chunks/fascia-app_480664f5._.js:8249:51) @ http://localhost:5555/_next/static/chunks/3c208_next_dist_807d0b67._.js:3127
+[  384115ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  385118ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  386120ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  387127ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  388134ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  393140ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  398147ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  403172ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  408189ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  413226ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  418339ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
+[  423644ms] [ERROR] WebSocket connection to 'ws://localhost:5555/_next/webpack-hmr?id=f4IXNxej7kkXzWgs4w2BP' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:5555/_next/static/chunks/3c208_next_dist_client_6dfd8b75._.js:10878
